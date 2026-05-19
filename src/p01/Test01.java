@@ -6,7 +6,7 @@ public class Test01 {
 		System.out.println("森田光香");
 		System.out.println("田中翔大");
 		System.out.println("吉田");
-		System.out.println("I am git");
+		System.out.println("3333333333");
 	}
 
 }
